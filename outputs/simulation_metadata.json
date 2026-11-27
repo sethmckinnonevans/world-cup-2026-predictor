@@ -1,0 +1,8 @@
+{
+    "simulations": 10000,
+    "random_seed": 42,
+    "model": "Weighted Poisson with Dixon-Coles adjustment",
+    "tournament": "2026 FIFA World Cup",
+    "teams": 48,
+    "groups": 12
+}

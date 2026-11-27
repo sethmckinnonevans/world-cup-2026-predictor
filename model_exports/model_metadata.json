@@ -1,0 +1,21 @@
+{
+    "model": "Weighted Dixon-Coles",
+    "formula": "goals ~ C(team) + C(opponent) + is_home + elo_diff + form_diff + team_gf_5 + opponent_ga_5",
+    "rho": -0.022822481210722008,
+    "half_life_years": 6,
+    "reference_date": "2022-12-31",
+    "training_period": "2000-01-01 to 2022-12-31",
+    "test_period": "2023-01-01 to 2026-06-10",
+    "outcome_order": [
+        "Home Win",
+        "Away Win",
+        "Draw"
+    ],
+    "max_goals": 30,
+    "features": [
+        "elo_diff",
+        "form_diff",
+        "team_gf_5",
+        "opponent_ga_5"
+    ]
+}
